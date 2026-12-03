@@ -1,0 +1,22 @@
+{
+  "id": "com.elevatorrobot.deployments",
+  "name": "Deployments",
+  "description": "Browse Amplify deployment reports, steps, and failure details inside Mattermost.",
+  "version": "0.1.1",
+  "homepage_url": "https://github.com/Elevator-Robot/mattermost-plugin-deployments",
+  "support_url": "https://github.com/Elevator-Robot/mattermost-plugin-deployments/issues",
+  "release_notes_url": "https://github.com/Elevator-Robot/mattermost-plugin-deployments/releases",
+  "icon_path": "assets/icon.svg",
+  "min_server_version": "11.7.0",
+  "server": {"executables": {"linux-amd64": "server/plugin-linux-amd64", "linux-arm64": "server/plugin-linux-arm64"}},
+  "webapp": {"bundle_path": "webapp/main.js"},
+  "settings_schema": {
+    "settings": [{
+      "key": "Apps",
+      "display_name": "Apps",
+      "type": "longtext",
+      "help_text": "JSON array: key, name, app_id, channel_id, and optional site_url. Users only see apps whose report channels they can read. Add an app here after configuring its reporting feed.",
+      "default": "[]"
+    }]
+  }
+}
